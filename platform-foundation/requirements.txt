@@ -14,7 +14,7 @@ cdk-nag==2.36.0
 # Data generation + Iceberg manipulation
 boto3==1.40.0
 pyiceberg==0.7.1
-pyarrow==24.0.0
+pyarrow==26.0.1
 pandas==2.3.3
 numpy==2.4.6
 faker==30.3.0
